@@ -22,11 +22,11 @@
   {
     "slug": "packetbench",
     "title": "PacketBench",
-    "subtitle": "Desktop workspace for coding agents",
-    "mobileSubtitle": "Agent workspace",
-    "tags": ["DESKTOP", "AGENT CLIS", "MCP"],
-    "url": "https://github.com/packetloss404/PacketBench",
-    "repo": "packetloss404/PacketBench",
+    "subtitle": "Desktop coding-agent startup",
+    "mobileSubtitle": "Agent startup",
+    "tags": ["STARTUP", "DESKTOP", "PRIVATE SOURCE"],
+    "url": "https://www.packetloss404.com/packetbench/",
+    "repo": null,
     "accent": "screenGlow"
   },
   {

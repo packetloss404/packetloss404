@@ -70,7 +70,7 @@ function main() {
     status:   formatStatus(status),
     projectGroups: formatProjectGroups(projectGroups),
     year:     String(new Date().getFullYear()),
-    updated:  new Date().toISOString().slice(0, 10),
+    updated:  new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()),
   };
 
   let output = template;

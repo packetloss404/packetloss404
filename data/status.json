@@ -1,10 +1,10 @@
 {
-  "now": "Building deployment and model-routing systems with Midnight and Sugar, alongside connected coding tools in PacketBench and packetcode. Open to remote-first Platform Engineering and Forward Deployed AI roles, with onsite work considered for the right team and location.",
+  "now": "Building deployment and model-routing systems with Midnight and Sugar, alongside PacketBench, my proprietary coding-agent startup, and the packetcode terminal agent. Open to remote-first Platform Engineering and Forward Deployed AI roles, with onsite work considered for the right team and location.",
   "links": [
     { "label": "packetloss404.com", "url": "https://www.packetloss404.com" },
     { "label": "Midnight", "url": "https://deployatmidnight.com/" },
     { "label": "Sugar", "url": "https://usesugar.dev/" },
-    { "label": "PacketBench", "url": "https://github.com/packetloss404/PacketBench" },
+    { "label": "PacketBench", "url": "https://www.packetloss404.com/packetbench/" },
     { "label": "packetcode", "url": "https://github.com/packetloss404/packetcode" }
   ]
 }

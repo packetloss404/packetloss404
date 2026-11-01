@@ -22,7 +22,7 @@ A career in enterprise infrastructure underneath it — VMware/Omnissa, Azure, i
 
 ## projects
 
-Building [Midnight](https://deployatmidnight.com/) for self-hosted deployments and [Sugar](https://usesugar.dev/) for coding-agent model routing. Midnight's source is coming soon; Sugar's remains private.
+Building [PacketBench](https://www.packetloss404.com/packetbench/), my independent software startup for coding-agent workflows, alongside [Midnight](https://deployatmidnight.com/) for self-hosted deployments and [Sugar](https://usesugar.dev/) for model routing. PacketBench is in active development with private source and proprietary future releases. Midnight's source is coming soon; Sugar's remains private.
 
 ### Agents & simulation
 
@@ -65,9 +65,9 @@ Customer-facing software, creative operations, and an AI game world.
 
 ## currently
 
-> Building deployment and model-routing systems with Midnight and Sugar, alongside connected coding tools in PacketBench and packetcode. Open to remote-first Platform Engineering and Forward Deployed AI roles, with onsite work considered for the right team and location.
+> Building deployment and model-routing systems with Midnight and Sugar, alongside PacketBench, my proprietary coding-agent startup, and the packetcode terminal agent. Open to remote-first Platform Engineering and Forward Deployed AI roles, with onsite work considered for the right team and location.
 >
-> [packetloss404.com](https://www.packetloss404.com) · [Midnight](https://deployatmidnight.com/) · [Sugar](https://usesugar.dev/) · [PacketBench](https://github.com/packetloss404/PacketBench) · [packetcode](https://github.com/packetloss404/packetcode)
+> [packetloss404.com](https://www.packetloss404.com) · [Midnight](https://deployatmidnight.com/) · [Sugar](https://usesugar.dev/) · [PacketBench](https://www.packetloss404.com/packetbench/) · [packetcode](https://github.com/packetloss404/packetcode)
 
 ---
 
@@ -78,4 +78,4 @@ Customer-facing software, creative operations, and an AI game world.
   <a href="https://github.com/packetloss404"><code>[ gh ] github</code></a>
 </p>
 
-<p align="center"><sub>last refresh: <code>2026-10-14</code> · auto-built from <code>templates/README.template.md</code></sub></p>
+<p align="center"><sub>last refresh: <code>2026-10-31</code> · auto-built from <code>templates/README.template.md</code></sub></p>

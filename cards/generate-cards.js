@@ -206,7 +206,7 @@ ${group.projects.map(card).join('\n')}
   <main>
     <h1>Projects</h1>
     <p>Preview of the project gallery in the profile README.</p>
-    <p>Building <a href="https://deployatmidnight.com/">Midnight</a> for self-hosted deployments and <a href="https://usesugar.dev/">Sugar</a> for coding-agent model routing. Midnight's source is coming soon; Sugar's remains private.</p>
+    <p>Building <a href="https://www.packetloss404.com/packetbench/">PacketBench</a>, my independent software startup for coding-agent workflows, alongside <a href="https://deployatmidnight.com/">Midnight</a> and <a href="https://usesugar.dev/">Sugar</a>. PacketBench is in active development with private source and proprietary future releases.</p>
 ${groups}
     <p class="more">Private-source cards open public project descriptions. <a href="https://www.packetloss404.com/">Explore the full portfolio</a>.</p>
   </main>

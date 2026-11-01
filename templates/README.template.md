@@ -22,7 +22,7 @@ A career in enterprise infrastructure underneath it — VMware/Omnissa, Azure, i
 
 ## projects
 
-Building [Midnight](https://deployatmidnight.com/) for self-hosted deployments and [Sugar](https://usesugar.dev/) for coding-agent model routing. Midnight's source is coming soon; Sugar's remains private.
+Building [PacketBench](https://www.packetloss404.com/packetbench/), my independent software startup for coding-agent workflows, alongside [Midnight](https://deployatmidnight.com/) for self-hosted deployments and [Sugar](https://usesugar.dev/) for model routing. PacketBench is in active development with private source and proprietary future releases. Midnight's source is coming soon; Sugar's remains private.
 
 {{projectGroups}}
 
