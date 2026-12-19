@@ -4,25 +4,37 @@
 
 ```
 packetloss404@void:~$ whoami
-> Ian Walmsley — Platform Engineer · Forward Deployed AI Engineer
-> Enterprise infrastructure · customer implementation · AI platforms
-> Iowa · Remote
+> Ian Walmsley — Senior Systems & Infrastructure Engineer
+> VMware · Windows Server · Azure · Linux · Automation
+> Des Moines, Iowa
 packetloss404@void:~$ cat ~/.site
-> https://www.packetloss404.com  # what I build, and why
-> https://ianwalmsley.me         # the career side
+> https://ianwalmsley.me         # career and infrastructure work
+> https://www.packetloss404.com  # AI tools and software projects
 ```
+
+## infrastructure & systems
+
+I build, modernize, and troubleshoot enterprise infrastructure—from Windows Server and VMware to identity, networking, backups, and automation. I like figuring out how systems fit together, solving difficult problems, and building tools that make the work easier.
+
+`Windows Server` · `VMware vSphere / ESXi` · `Azure` · `Linux` · `Active Directory / Entra ID` · `Microsoft 365` · `PowerShell / PowerCLI`
+
+## career background
+
+- **Infrastructure ownership — Performance Display & Millwork, 2019–2020.** As Director of Information Technology, I owned networking, servers, identity, migrations, backups, budgets, and vendors for a manufacturing operation.
+- **Enterprise engineering — Anunta Technologies (Omnissa Horizon Accelerator Program), Skaletek Solutions, and Breezeline.** Horizon / VDI architecture, Tier 2/3 escalations, image lifecycle automation, and troubleshooting across compute, storage, networking, and identity.
+- **Consulting — IANLAN LLC, 2015–2026.** As founder and principal consultant, I delivered infrastructure modernization, migrations, automation, and disaster-recovery planning alongside employed engineering roles.
+
+[Full career history](https://ianwalmsley.me/) · [Senior Systems Engineer résumé (PDF)](https://ianwalmsley.me/Ian_Walmsley_Senior_Systems_Engineer_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/iwalmsley/)
 
 ## what I build
 
-Customer-ready AI platforms, end-to-end — multi-provider LLM routers (hand-rolled, no SDKs), MCP clients & servers from scratch, Voyager-style agent loops, sandboxed tool runtimes, RAG, and agent evaluation inside synthetic worlds: closed-sandbox internets, simulated enterprise networks, and autonomous Minecraft civilizations. Production-minded: real test suites, security (SSRF defense, credential vaults, hash-chained audit logs), and durable persistence.
+Outside enterprise roles, I build AI and developer tools: coding-agent workspaces, model gateways, and self-hosted deployment platforms. I bring the same infrastructure habits into software: explicit permissions, observable failures, recoverable state, and repeatable operations.
 
-A career in enterprise infrastructure underneath it — VMware/Omnissa, Azure, identity, storage, networking, and the automation that replaced the manual version of all of it. I work from customer constraints through architecture, implementation, and production support. That's why these systems ship with permission engines, audit logs, and sandboxes instead of a shell call and optimism.
-
-`TypeScript` · `Rust` · `Python` · `Go` · `PowerShell` · LLM orchestration · MCP · agents · evals · simulation
+`TypeScript` · `Rust` · `Python` · `Go` · `PowerShell` · `Docker` · MCP · LLM APIs · agent tooling
 
 ## projects
 
-Building [PacketBench](https://www.packetloss404.com/packetbench/), my independent software startup for coding-agent workflows, alongside [Midnight](https://deployatmidnight.com/) for self-hosted deployments and [Sugar](https://usesugar.dev/) for model routing. PacketBench is in active development with private source and proprietary future releases. Midnight's source is coming soon; Sugar's remains private.
+Building [PacketBench](https://www.packetloss404.com/packetbench/), my independent software startup for coding-agent workflows, alongside [Midnight](https://deployatmidnight.com/) for self-hosted deployments and [Sugar](https://usesugar.dev/) for model routing. PacketBench is in active development with private source and proprietary future releases. Midnight is a self-hosted alpha with [public source](https://github.com/packetloss404/midnight); Sugar is an invite-only alpha in daily use with private source.
 
 ### Agents & simulation
 
@@ -65,9 +77,9 @@ Customer-facing software, creative operations, and an AI game world.
 
 ## currently
 
-> Building deployment and model-routing systems with Midnight and Sugar, alongside PacketBench, my proprietary coding-agent startup, and the packetcode terminal agent. Open to remote-first Platform Engineering and Forward Deployed AI roles, with onsite work considered for the right team and location.
+> Building AI and developer tools alongside my infrastructure work: PacketBench for coding-agent workflows, Midnight for self-hosted deployment, Sugar for model routing, and packetcode for the terminal. The focus is practical automation, clear permissions, observable failures, and recoverable state. See the career site for enterprise experience and the portfolio for current project stages.
 >
-> [packetloss404.com](https://www.packetloss404.com) · [Midnight](https://deployatmidnight.com/) · [Sugar](https://usesugar.dev/) · [PacketBench](https://www.packetloss404.com/packetbench/) · [packetcode](https://github.com/packetloss404/packetcode)
+> [Career & systems résumé](https://ianwalmsley.me/) · [packetloss404.com](https://www.packetloss404.com) · [Midnight](https://deployatmidnight.com/) · [Sugar](https://usesugar.dev/) · [PacketBench](https://www.packetloss404.com/packetbench/) · [packetcode](https://github.com/packetloss404/packetcode)
 
 ---
 
@@ -78,4 +90,6 @@ Customer-facing software, creative operations, and an AI game world.
   <a href="https://github.com/packetloss404"><code>[ gh ] github</code></a>
 </p>
 
-<p align="center"><sub>last refresh: <code>2026-10-31</code> · auto-built from <code>templates/README.template.md</code></sub></p>
+<p align="center"><sub>last refresh: <code>2026-12-18</code> · auto-built from <code>templates/README.template.md</code></sub></p>
+
+<!-- Profile copy v1.0 | Changelog: 2026-12-18 — Lead with systems and infrastructure, add concise career evidence, and retain independent software work. -->

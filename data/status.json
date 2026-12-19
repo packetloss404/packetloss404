@@ -1,10 +1,29 @@
 {
-  "now": "Building deployment and model-routing systems with Midnight and Sugar, alongside PacketBench, my proprietary coding-agent startup, and the packetcode terminal agent. Open to remote-first Platform Engineering and Forward Deployed AI roles, with onsite work considered for the right team and location.",
+  "now": "Building AI and developer tools alongside my infrastructure work: PacketBench for coding-agent workflows, Midnight for self-hosted deployment, Sugar for model routing, and packetcode for the terminal. The focus is practical automation, clear permissions, observable failures, and recoverable state. See the career site for enterprise experience and the portfolio for current project stages.",
   "links": [
-    { "label": "packetloss404.com", "url": "https://www.packetloss404.com" },
-    { "label": "Midnight", "url": "https://deployatmidnight.com/" },
-    { "label": "Sugar", "url": "https://usesugar.dev/" },
-    { "label": "PacketBench", "url": "https://www.packetloss404.com/packetbench/" },
-    { "label": "packetcode", "url": "https://github.com/packetloss404/packetcode" }
+    {
+      "label": "Career & systems résumé",
+      "url": "https://ianwalmsley.me/"
+    },
+    {
+      "label": "packetloss404.com",
+      "url": "https://www.packetloss404.com"
+    },
+    {
+      "label": "Midnight",
+      "url": "https://deployatmidnight.com/"
+    },
+    {
+      "label": "Sugar",
+      "url": "https://usesugar.dev/"
+    },
+    {
+      "label": "PacketBench",
+      "url": "https://www.packetloss404.com/packetbench/"
+    },
+    {
+      "label": "packetcode",
+      "url": "https://github.com/packetloss404/packetcode"
+    }
   ]
 }
