@@ -34,7 +34,7 @@ Outside enterprise roles, I build AI and developer tools: coding-agent workspace
 
 ## projects
 
-Building [PacketBench](https://www.packetloss404.com/packetbench/), my independent software startup for coding-agent workflows, alongside [Midnight](https://deployatmidnight.com/) for self-hosted deployments and [Sugar](https://usesugar.dev/) for model routing. PacketBench is in active development with private source and proprietary future releases. Midnight is a self-hosted alpha with [public source](https://github.com/packetloss404/midnight); Sugar is an invite-only alpha in daily use with private source.
+Building [PacketBench](https://packetloss404.github.io/packetbench/), my independent software startup for coding-agent workflows, alongside [Midnight](https://deployatmidnight.com/) for self-hosted deployments and [Sugar](https://usesugar.dev/) for model routing. PacketBench is in active development with private source and proprietary future releases. Midnight is a self-hosted alpha with [public source](https://github.com/packetloss404/midnight); Sugar is an invite-only alpha in daily use with private source.
 
 ### Agents & simulation
 
@@ -79,7 +79,7 @@ Customer-facing software, creative operations, and an AI game world.
 
 > Building AI and developer tools alongside my infrastructure work: PacketBench for coding-agent workflows, Midnight for self-hosted deployment, Sugar for model routing, and packetcode for the terminal. The focus is practical automation, clear permissions, observable failures, and recoverable state. See the career site for enterprise experience and the portfolio for current project stages.
 >
-> [Career & systems résumé](https://ianwalmsley.me/) · [packetloss404.com](https://www.packetloss404.com) · [Midnight](https://deployatmidnight.com/) · [Sugar](https://usesugar.dev/) · [PacketBench](https://www.packetloss404.com/packetbench/) · [packetcode](https://github.com/packetloss404/packetcode)
+> [Career & systems résumé](https://ianwalmsley.me/) · [packetloss404.com](https://www.packetloss404.com) · [Midnight](https://deployatmidnight.com/) · [Sugar](https://usesugar.dev/) · [PacketBench](https://packetloss404.github.io/packetbench/) · [packetcode](https://github.com/packetloss404/packetcode)
 
 ---
 
